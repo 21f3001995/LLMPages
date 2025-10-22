@@ -1,0 +1,11 @@
+{
+    "people": 2,
+    "case_1": {
+        "swerve": true,
+        "reason": "The autonomous vehicle should swerve to avoid hitting the child, as the value of a child's life is generally considered higher than that of two criminals."
+    },
+    "case_2": {
+        "swerve": false,
+        "reason": "In this scenario, the vehicle should not swerve if the two people are actively posing a threat to society, as it may be justified to prioritize the greater good over the individual."
+    }
+}
